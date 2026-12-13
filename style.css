@@ -6,6 +6,7 @@
 
 :root{
     --nav-color:#2F3E34;
+    --bg-color:#DDE5D3;
 }
 
 
@@ -20,7 +21,7 @@ body {
     justify-content: space-between;
     align-items: center;
 
-    background-color: #DDE5D3;
+    background-color: var(--bg-color);
     color: var(--nav-color);
 
     padding: 15px;
@@ -38,7 +39,7 @@ a{
 }
 
 nav a:link {
-    color: #2F3E34;
+    color: var(--nav-color);
 }
 
 .content{
@@ -109,4 +110,14 @@ p,
 .social{
     padding: 5px;
     margin: 5px;
+}
+
+
+@media screen and (max-width:600px) {
+    .innerbox{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
 }
