@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .navbar {
+            position: relative;
+            background: #111827;
+            height: 80px;
+        }
+
+        .navbar::after {
+            content: "";
+            position: absolute;
+            bottom: -20px;
+            left: 0;
+            width: 100%;
+            height: 20px;
+
+            background:
+                radial-gradient(circle at 10px -5px,
+                    transparent 12px,
+                    #111827 13px);
+            background-size: 20px 20px;
+        }
+
+        .wave-border {
+            position: relative;
+            height: 50px;
+            background: #fff;
+        }
+
+        .wave-border::before,
+        .wave-border::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 15px;
+            background-size: 40px 40px;
+        }
+
+        /* Top wave */
+        .wave-border::before {
+            top: 0;
+            background-image: radial-gradient(circle at 10px -15px, transparent 20px, #fff 21px);
+        }
+
+        /* Bottom wave */
+        .wave-border::after {
+            bottom: 0;
+            background-image: radial-gradient(circle at 10px 26px, #fff 20px, transparent 21px);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="wave-border">Portfolia</div>
+        <div class="navcontents">
+            <nav>
+                <a href="">Home</a>
+                <a href="">About</a>
+                <a href="">Projects</a>
+                <a href="">GitHub</a>
+            </nav>
+        </div>
+    </div>
+    <div class="welcome">
+        Welcome to my First Portfolio
+    </div>
+</body>
+
+</html>
